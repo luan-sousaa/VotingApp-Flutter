@@ -1,0 +1,1 @@
+ /Users/luan/AndroidStudioProjects/FirstApp/.dart_tool/flutter_build/45d47852e59c54365a74dc4af0802ebc/native_assets.json: 
